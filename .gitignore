@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+spacetimedb/dist/
+
+# Local env & secrets (copy from .env.example)
+.env
+.env.*
+!.env.example
+
+# SpacetimeDB CLI local overrides
+spacetime.local.json
+
+# Logs & caches
+*.log
+npm-debug.log*
+.pnpm-debug.log*
+.vite/
+*.tsbuildinfo
+
+# Test / coverage
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE (optional — remove lines if you want shared editor config)
+.idea/
